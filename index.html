@@ -1,0 +1,44 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Order System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Food Order System</h1>
+
+        <div class="form-container">
+            <div class="input-group">
+                <label for="foodName">Food Name:</label>
+                <input type="text" id="foodName" placeholder="Enter food name">
+            </div>
+            <div class="input-group">
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" min="1" max="10" value="1">
+            </div>
+            <button onclick="orderSystem.addOrder()">Add Order</button>
+        </div>
+
+        <div id="message-area">
+            Messages will appear here.
+        </div>
+
+        <h2>Current Orders</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Quantity</th>
+                </tr>
+            </thead>
+            <tbody id="orderTableBody">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
